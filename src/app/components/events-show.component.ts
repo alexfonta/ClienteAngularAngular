@@ -17,14 +17,14 @@ export class EventsShowComponent {
     {
       title: 'Evento Deportivo',
       description: 'Partido de fútbol emocionante entre dos grandes equipos.\nNo te lo pierdas en directo.',
-      image: '',
+      image: 'eventoDeportivo.png',
       price: 25.50,
       date: '2025-03-15'
     },
     {
       title: 'Concierto Rock',
       description: 'Concierto en vivo con las mejores bandas de rock del momento.\nMúsica en vivo toda la noche.',
-      image: '',
+      image: 'eventoRock.png',
       price: 45.00,
       date: '2025-04-20'
     }

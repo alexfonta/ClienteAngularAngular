@@ -1,7 +1,0 @@
-<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
-  <rect width="300" height="200" fill="#4ECDC4"/>
-  <rect x="50" y="40" width="40" height="120" fill="#FFE66D"/>
-  <rect x="130" y="30" width="40" height="130" fill="#95E1D3"/>
-  <rect x="210" y="50" width="40" height="110" fill="#FF6B6B"/>
-  <text x="150" y="190" font-size="24" font-weight="bold" text-anchor="middle" fill="white">Concierto</text>
-</svg>
