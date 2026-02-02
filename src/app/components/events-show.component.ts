@@ -17,14 +17,14 @@ export class EventsShowComponent {
     {
       title: 'Evento Deportivo',
       description: 'Partido de fútbol emocionante entre dos grandes equipos.\nNo te lo pierdas en directo.',
-      image: 'evento1.svg',
+      image: '',
       price: 25.50,
       date: '2025-03-15'
     },
     {
       title: 'Concierto Rock',
       description: 'Concierto en vivo con las mejores bandas de rock del momento.\nMúsica en vivo toda la noche.',
-      image: 'evento2.svg',
+      image: '',
       price: 45.00,
       date: '2025-04-20'
     }
@@ -60,16 +60,5 @@ export class EventsShowComponent {
         date: ''
       };
     }
-  }
-
-  changeImage(fileInput: HTMLInputElement) {
-    if (!fileInput.files || fileInput.files.length === 0) {
-      return;
-    }
-    const reader = new FileReader();
-    reader.readAsDataURL(fileInput.files[0]);
-    reader.addEventListener('loadend', () => {
-      this.newEvent.image = reader.result as string;
-    });
   }
 }

@@ -59,24 +59,6 @@
           />
         </div>
 
-        <div class="form-group">
-          <label for="image">Imagen</label>
-          <input
-            type="file"
-            class="form-control"
-            id="image"
-            name="image"
-            #fileImage
-            (change)="changeImage(fileImage)"
-          />
-        </div>
-
-        @if (newEvent.image) {
-          <div class="mb-3">
-            <img [src]="newEvent.image" alt="Event preview" class="img-thumbnail" style="max-width: 200px;" />
-          </div>
-        }
-
         <button type="submit" class="btn btn-primary">Crear Evento</button>
       </form>
     </div>
@@ -113,11 +95,6 @@
     @for (event of events | eventFilter: search; track event.title) {
       <div class="col-md-6 col-lg-4 mb-4">
         <div class="card h-100">
-          @if (event.image && !event.image.startsWith('data:')) {
-            <img [src]="event.image" class="card-img-top" [alt]="event.title" />
-          } @else if (event.image && event.image.startsWith('data:')) {
-            <img [src]="event.image" class="card-img-top" [alt]="event.title" />
-          }
           <div class="card-body">
             <h5 class="card-title">{{ event.title | titlecase }}</h5>
             <p class="card-text" [innerText]="event.description"></p>
