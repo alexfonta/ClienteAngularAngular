@@ -1,23 +1,8 @@
-/* Header */
-.header {
-  background-color: #2c3e50;
-  color: white;
-  padding: 20px 30px;
-  margin-bottom: 40px;
-}
-
-.header-title {
-  margin: 0;
-  font-size: 28px;
-  font-weight: 300;
-  letter-spacing: 1px;
-}
-
 /* Main Container */
 .container-main {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 30px 20px;
 }
 
 /* Form Card */
@@ -62,6 +47,20 @@
   outline: none;
   border-color: #4CAF50;
   box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+.image-preview {
+  margin: 15px 0;
+  max-width: 200px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.image-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 /* Buttons */
@@ -133,8 +132,39 @@
   background: white;
   border: 1px solid #ddd;
   border-radius: 4px;
-  padding: 20px;
+  overflow: hidden;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.event-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background-color: #f5f5f5;
+}
+
+.event-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event-image.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e8e8e8;
+  color: #999;
+  font-size: 14px;
+}
+
+.event-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .event-title {
@@ -150,6 +180,7 @@
   color: #666;
   line-height: 1.5;
   white-space: pre-wrap;
+  flex: 1;
 }
 
 .event-info {

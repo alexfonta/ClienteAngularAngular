@@ -1,7 +1,7 @@
-<!-- Header -->
-<header class="header">
-  <h1 class="header-title">Angular Events</h1>
-</header>
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">Angular Events</a>
+</nav>
 
 <!-- Main Content -->
 <div class="container-main">
@@ -59,6 +59,24 @@
         />
       </div>
 
+      <div class="form-group">
+        <label for="image">Imagen</label>
+        <input
+          type="file"
+          class="form-control"
+          id="image"
+          name="image"
+          #fileImage
+          (change)="changeImage(fileImage)"
+        />
+      </div>
+
+      @if (newEvent.image) {
+        <div class="image-preview">
+          <img [src]="newEvent.image" alt="Event preview" />
+        </div>
+      }
+
       <button type="submit" class="btn btn-primary">Crear Evento</button>
     </form>
   </div>
@@ -82,9 +100,20 @@
   <div class="events-list">
     @for (event of events | eventFilter: search; track event.title) {
       <div class="event-card">
-        <h4 class="event-title">{{ event.title | titlecase }}</h4>
-        <p class="event-description" [innerText]="event.description"></p>
-        <p class="event-info">{{ event.date }} {{ event.price | currency: 'EUR' }}</p>
+        @if (event.image) {
+          <div class="event-image">
+            <img [src]="event.image" [alt]="event.title" />
+          </div>
+        } @else {
+          <div class="event-image placeholder">
+            <span>Sin imagen</span>
+          </div>
+        }
+        <div class="event-content">
+          <h4 class="event-title">{{ event.title | titlecase }}</h4>
+          <p class="event-description" [innerText]="event.description"></p>
+          <p class="event-info">{{ event.date }} {{ event.price | currency: 'EUR' }}</p>
+        </div>
       </div>
     } @empty {
       <p class="text-center text-muted">No se encontraron eventos.</p>
