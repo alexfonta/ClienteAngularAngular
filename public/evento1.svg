@@ -1,0 +1,7 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FF6B6B"/>
+  <circle cx="150" cy="100" r="40" fill="#FFE66D"/>
+  <circle cx="100" cy="150" r="20" fill="#95E1D3"/>
+  <circle cx="200" cy="150" r="20" fill="#95E1D3"/>
+  <text x="150" y="190" font-size="24" font-weight="bold" text-anchor="middle" fill="white">Evento Deportivo</text>
+</svg>
